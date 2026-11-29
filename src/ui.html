@@ -203,6 +203,28 @@ h2{color:#5A3208}.sheet h2{font-size:28px}
 .logo-sub{font-family:var(--display);font-weight:600;letter-spacing:.14em;font-size:14px;color:#6B3604;background:linear-gradient(180deg,#FFFCEB,#FFEFC0);padding:7px 16px;border-radius:999px;box-shadow:0 0 0 2px #EBC86A,0 3px 0 #D9A92E}
 .sp-note{font-family:var(--display);font-weight:600;font-size:20px;color:#5A3208;background:rgba(255,252,240,.85);padding:6px 16px;border-radius:14px}
 @media (prefers-reduced-motion:reduce){.pin,.logo,.btn.big{animation:none}}
+
+/* ===== cozy theme ===== */
+#top{background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 46px),repeating-linear-gradient(0deg,rgba(90,50,10,.07) 0 1px,transparent 1px 9px),linear-gradient(180deg,#D49559,#A96E36);box-shadow:0 4px 0 #7A4A1E,0 10px 20px rgba(60,30,0,.25),inset 0 2px 0 rgba(255,255,255,.3)}
+#vname span{color:#FFF4DA;text-shadow:0 2px 0 #6B3A12}
+#nav{box-shadow:0 0 0 3px #C98B4E,0 6px 0 #7A4A1E,0 12px 24px rgba(60,30,0,.25),inset 0 2px 0 #fff}
+.sheet{border:4px solid #FFF8E8;box-shadow:0 0 0 4px #C98B4E,0 0 0 7px #8A5A34,0 14px 0 rgba(90,50,10,.3),0 30px 60px rgba(0,0,0,.3);outline:2px dashed rgba(201,139,78,.45);outline-offset:-12px;padding:24px}
+.chestwrap{position:relative;height:190px;display:grid;place-items:center;margin:0;overflow:hidden}
+.chestwrap>*{grid-area:1/1}
+.rays{width:260px;height:260px;border-radius:50%;background:repeating-conic-gradient(rgba(255,206,74,.6) 0 10deg,rgba(255,206,74,0) 10deg 22deg);-webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chest{position:relative;filter:drop-shadow(0 6px 0 rgba(90,50,10,.15));animation:popin .5s cubic-bezier(.2,1.6,.4,1) both}
+.chest .lid{transform-box:fill-box;transform-origin:10% 100%;animation:lid .55s .35s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes lid{to{transform:rotate(-24deg) translate(-6px,-10px)}}
+.coins{position:relative;width:0;height:0}
+.coins i{position:absolute;left:-10px;top:-10px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFF3A8,#F6C945 55%,#C48A12);box-shadow:inset 0 0 0 2px #C48A12;opacity:0;animation:coin .9s var(--d) cubic-bezier(.2,.8,.4,1) both}
+@keyframes coin{0%{transform:translate(0,0) scale(.3);opacity:0}25%{opacity:1}100%{transform:translate(var(--x),-80px) scale(1);opacity:0}}
+.popin{animation:popin .55s cubic-bezier(.2,1.6,.4,1) both;filter:drop-shadow(0 8px 6px rgba(60,40,10,.25))}
+@keyframes popin{from{transform:scale(.3);opacity:0}}
+#coach{bottom:84px;padding:10px 18px 10px 10px;border-radius:22px}
+#coach .face{margin-top:-26px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.15))}
+.who .face{filter:drop-shadow(0 4px 4px rgba(0,0,0,.12))}
+@media (prefers-reduced-motion:reduce){.rays,.chest,.chest .lid,.coins i,.popin{animation:none}.coins{display:none}}
 </style>
 
 <div id="app">
